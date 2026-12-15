@@ -1,14 +1,6 @@
 <div align="center">
 
-<img src="assets/07d808df73b6505ef00f4ea77f90b616.gif" alt="Cherry blossom tree under the moon" width="400" />
-
-<br/>
-
-# Hi there! 🌸
-
-**Data Analyst · Computational Neuroscience**
-
-<sub>Turning complex data into clear, human stories.</sub>
+<img src="assets/banner.gif" alt="Data Analyst · Computational Neuroscience. Turning complex data into clear, human stories. Cherry blossom tree under the moon." width="100%" />
 
 </div>
 
@@ -25,9 +17,7 @@
 
 ### About me
 
-I'm a data analyst who is curious about how the brain works, and how data can help us understand it. This profile is where I keep the work that shows how I think, analyze, and learn.
-
-I like analyses that are **rigorous, reproducible, and readable**: clean code, clear documentation, and results that someone else can follow and verify.
+I'm a data analyst who is curious about how the brain works, and how data can help us understand it. This profile is where I keep the work that shows my results, analysis, and conclusions.
 
 - **Research focus:** computational neuroscience, with an interest in behavioral and neural data, modeling, and statistics
 - **What I do:** data cleaning, exploratory analysis, statistical modeling, visualization
