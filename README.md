@@ -1,8 +1,10 @@
-<div align="center">
-
-<img src="assets/banner.gif" alt="Data Analyst · Computational Neuroscience. Turning complex data into clear, human stories. Cherry blossom tree under the moon." width="100%" />
-
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/banner.gif" alt="Data Analytics · Neuroscience. Cherry blossom tree under the moon." width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -77,12 +79,6 @@ I'm a data analyst who is curious about how the brain works, and how data can he
 
 <br/>
 -->
-
-
-## Let's connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-20162E?style=for-the-badge&logo=github&logoColor=E0C3DD)](https://github.com/vibarbosa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-20162E?style=for-the-badge&logo=linkedin&logoColor=E0C3DD)](https://www.linkedin.com/)
 
 <br/>
 
