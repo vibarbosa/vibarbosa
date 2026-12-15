@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/07d808df73b6505ef00f4ea77f90b616.gif" alt="Cherry blossom tree under the moon" width="100%" />
+<img src="assets/07d808df73b6505ef00f4ea77f90b616.gif" alt="Cherry blossom tree under the moon" width="400" />
 
 <br/>
 
