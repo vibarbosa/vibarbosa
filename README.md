@@ -17,7 +17,7 @@
 
 ### About me
 
-I'm a data analyst who is curious about how the brain works, and how data can help us understand it. This profile is where I keep the work that shows my results, analysis, and conclusions.
+I'm a data analyst who is curious about how the brain works, and how data can help us understand it. This profile is where I share work that showcases my analyses, results, and conclusions.
 
 - **Research focus:** computational neuroscience, with an interest in behavioral and neural data, modeling, and statistics
 - **What I do:** data cleaning, exploratory analysis, statistical modeling, visualization
